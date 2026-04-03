@@ -1,0 +1,44 @@
+[
+  {
+    "Item": "A1000",
+    "ItemName": "Iphone 15",
+    "Price": 1200.0,
+    "Currency": "USD",
+    "Quantity": 1
+  },
+  {
+    "Item": "A1001",
+    "ItemName": "Iphone 16",
+    "Price": 1500.0,
+    "Currency": "USD",
+    "Quantity": 1
+  },
+  {
+    "Item": "A1002",
+    "ItemName": "Samsung Galaxy S24",
+    "Price": 999.0,
+    "Currency": "USD",
+    "Quantity": 2
+  },
+  {
+    "Item": "A1003",
+    "ItemName": "MacBook Pro M3",
+    "Price": 2499.0,
+    "Currency": "USD",
+    "Quantity": 1
+  },
+  {
+    "Item": "A1004",
+    "ItemName": "iPad Air 5",
+    "Price": 599.0,
+    "Currency": "USD",
+    "Quantity": 3
+  },
+  {
+    "Item": "A23344",
+    "ItemName": "iphone 12",
+    "Price": 1203.0,
+    "Currency": "21343",
+    "Quantity": 1
+  }
+]
